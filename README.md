@@ -1,16 +1,30 @@
-# React + Vite
+# NeuroMirror — Biological Neuron vs. Artificial Neural Network Lab
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**NeuroMirror** is an interactive computational neuroscience and AI sandbox that lets students, educators, and developers observe a **real-time spiking biological neuron** side-by-side with an **artificial perceptron** under identical synaptic inputs and stress conditions.
 
-Currently, two official plugins are available:
+- **Live App:** <https://neuromirror-sigma.vercel.app/>
+- **Built For:** NeuroAI Hackathon 2026
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features
 
-## React Compiler
+- **Side-by-Side Live Simulation:** Compare a Leaky Integrate-and-Fire (LIF) biological neuron (resting at -70 mV, firing +40 mV action potentials across a myelin sheath) directly against an artificial neural unit (`z = Σ wᵢxᵢ + b` with Sigmoid, ReLU, and Step activations).
+- **Condition Lab (5 Stress Presets):** Test how **Healthy**, **Sleep Deprived**, **Demyelination (MS)**, **Hyperexcitable**, and **AI Weight Dropout** alter biological spike thresholds, myelin conduction velocity, and artificial outputs.
+- **Live Dual-Trace Oscilloscope:** Real-time SVG waveform tracking membrane potential (mV), dynamic firing threshold, hyperpolarization overshoot, and continuous AI activation simultaneously.
+- **Hebbian Learning (LTP):** Apply *"neurons that fire together, wire together"* weight updates on active excitatory pathways in one click.
+- **AI Neuro-Tutor:** Built-in deterministic neuroscience diagnostics with optional one-click **Gemini 2.5 Flash** or **Groq (Llama 3.3)** API integration for live Q&A.
+- **Brain vs. AI Blueprint & Lab Missions:** Structured architectural comparison table plus 3 interactive missions with live completion tracking.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+- **Frontend:** React, Vite, Tailwind CSS, Lucide Icons, custom real-time SVG animations
+- **Simulation Engine:** Custom JavaScript Leaky Integrate-and-Fire (LIF) membrane dynamics + Perceptron math engine
+- **AI Integration:** Built-in fallback Neuroscience Engine + Gemini / Groq REST API support
+- **Deployment:** Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run Locally
+
+```bash
+git clone [https://github.com/ayaanshaikh2513/neuromirror.git](https://github.com/ayaanshaikh2513/neuromirror.git)
+cd neuromirror
+npm install
+npm run dev
